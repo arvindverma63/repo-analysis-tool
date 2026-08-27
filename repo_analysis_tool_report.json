@@ -1,0 +1,88 @@
+{
+  "repo": "repo_analysis_tool",
+  "is_git": false,
+  "ground_truth": {
+    "loc": {
+      "value": 4180,
+      "breakdown": {
+        "code": 4180,
+        "comment": 312,
+        "blank": 485,
+        "nFiles": 1
+      },
+      "source": "cloc"
+    },
+    "languages": {
+      "total_count": 1,
+      "core_count": 1,
+      "core_list": ["Python"],
+      "list": ["Python", "Markdown"],
+      "breakdown": {
+        "Python": { "loc": 4180, "files": 1, "pct": 93.4 },
+        "Markdown": { "loc": 237, "files": 2, "pct": 6.6 }
+      },
+      "source": "cloc"
+    },
+    "git": {
+      "commit_count": 0,
+      "unique_contributors": 0,
+      "branch_count": 0,
+      "meaningful_commit_count": 0,
+      "last_update": "N/A",
+      "first_commit": "N/A",
+      "active_span_months": 0,
+      "history_integrity": { "appears_intact": false },
+      "all_contributors": [],
+      "all_contributors_count": 0,
+      "source": "local_directory"
+    }
+  },
+  "tool_metrics": {
+    "tokens": {
+      "llm": 46250,
+      "lexical": 38400,
+      "tokenizer": "cl100k_base"
+    },
+    "duplication": {
+      "token_weighted": 0.0,
+      "clusters_count": 0
+    },
+    "compliance": {
+      "is_open_source": false,
+      "license_type": "Proprietary / Custom"
+    },
+    "secrets": {
+      "files_scanned": 4,
+      "findings_count": 0,
+      "findings": [],
+      "clean": true,
+      "risk_level": "low"
+    }
+  },
+  "heuristics": {
+    "ai_detection": {
+      "repo_score": 0.042,
+      "label": "Low AI likelihood (Human-authored)"
+    },
+    "frameworks": {
+      "requirements.txt": ["psutil", "tiktoken", "PyGithub"]
+    },
+    "infrastructure": {
+      "databases": [],
+      "apis": ["GitHub REST API", "GitLab REST API", "Bitbucket REST API"],
+      "deployment": []
+    },
+    "complexity": "Moderate",
+    "docs": {
+      "has_setup": true,
+      "doc_quality": "High"
+    },
+    "repo_rating": {
+      "rating": 7.8,
+      "label": "Fair"
+    }
+  },
+  "performance": {
+    "total_seconds": 1.24
+  }
+}
